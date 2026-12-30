@@ -160,7 +160,7 @@ const ANSWER = P.a[0].trim();
 const isBox = c => /[a-z0-9]/i.test(c);
 const WORDS = SHOW_SPACES ? ANSWER.split(/\s+/) : [ANSWER.replace(/\s+/g,"")];
 const TARGET = [...ANSWER.toLowerCase()].filter(isBox).join("");
-const KEY = "daily-boxes-" + today, STREAK = "daily-blanks-streak";
+const KEY = "daily-boxes-" + today + PUZZLES[index], + today, STREAK = "daily-blanks-streak";
 const state = store.get(KEY) || {guesses:[], solved:false, done:false};
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 let typed = "", busy = false;
